@@ -169,9 +169,6 @@ if submitted and major:
     with st.expander("How to read this (important caveats)"):
         st.markdown(
             """
-- **"AI / data-focused company" is not the same as "laid off because of AI."** The dataset flags
-  companies whose business is AI, ML, data, security or crypto (including Big Tech firms such as Amazon,
-  Google, Meta, Microsoft and Intel); it does not record why a layoff happened.
 - **Majors are linked to industries by hand** (see `majors.py`). Your actual job prospects depend on
   your role, location and skills, not just the industry.
 - Layoff events come mostly from **tech and startup companies tracked by layoffs.fyi**, so traditional
